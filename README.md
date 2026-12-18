@@ -1,2 +1,0 @@
-# mymobile-mayapada
-Ya
